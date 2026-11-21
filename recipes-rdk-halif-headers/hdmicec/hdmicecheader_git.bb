@@ -10,8 +10,6 @@ inherit allarch
 
 SRC_URI = "${CMF_GITHUB_ROOT}/rdk-halif-hdmi_cec;${CMF_GITHUB_SRC_URI_SUFFIX}"
 
-S = "${UNPACKDIR}/git"
-
 # this is a Header package only, nothing to build
 do_compile[noexec] = "1"
 do_configure[noexec] = "1"
