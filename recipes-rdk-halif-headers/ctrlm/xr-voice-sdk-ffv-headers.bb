@@ -10,8 +10,6 @@ inherit allarch
 
 SRC_URI = "${CMF_GITHUB_ROOT}/xr-voice-sdk;${CMF_GITHUB_SRC_URI_SUFFIX};name=xr-voice-sdk-ffv-headers"
 
-S = "${WORKDIR}/git"
-
 # this is a Header package only, nothing to build
 do_configure[noexec] = "1"
 do_compile[noexec] = "1"
